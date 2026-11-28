@@ -22,10 +22,6 @@ Panels (d), (e) and (f) share one colour scale on purpose. The sum of
 (e) and (f) is (d) cell by cell, so the reader sees which of the two
 carries the anomaly without doing arithmetic.
 
-Panel (h) is rebinned here from the along break arrays stored in
-fig03_data.nc, over the range of N_b squared that the break actually
-occupies, so no bin is spent on an empty decade. Setting REBIN_H to
-False falls back to the bins formed in fig03_compute.py.
 
 Conventions, shared with the rest of the figure set
 

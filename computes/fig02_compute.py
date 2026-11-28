@@ -30,14 +30,6 @@ of the mode one structure function at the bed under the normalisation
 of Equation (phi). Each mode receives energy from the topography in
 proportion to that value, so it is the channel through which a surface
 trapped lens reaches the generation.
-
-Two definitions changed from version 2
---------------------------------------
-* The plume base hp is now the depth at which salinity first reaches
-  35, following Lentz (1995) and Geyer et al. (1996). The depth of the
-  maximum of N2 is retained alongside it as the pycnocline core, and
-  the two differ by a factor of several over the shelf.
-* The surface trapping index is measured above that plume base.
 =================================================================
 """
 

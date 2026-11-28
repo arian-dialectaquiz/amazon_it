@@ -41,10 +41,6 @@ Panel (e) then shows that the criticality along the break is common to
 the two experiments, which is the control that removes the geometry
 from the explanation.
 
-No discharge series is read or stored. The river forcing was built by
-interpolation in time and the file does not carry the values a
-discharge panel would need, so the experimental design is documented in
-the Methods and by the ctrl_discharge attribute alone.
 
 The spring and neap envelope of the regional sea surface height IS
 computed and stored, even though no panel of this figure draws it,

@@ -1,12 +1,9 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
+
 """
 fig05_plot.py
 =================================================================
 Figure 5  -  Radiation and where the energy is lost
 Amazon shelf internal tide manuscript, version 3
-
-Flat script. Every panel has its own axes handle.
 
 	axa  gs[0, 0:2]   depth integrated flux, rising, REF
 	axb  gs[0, 2:4]   the same at peak

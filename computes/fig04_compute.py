@@ -20,10 +20,6 @@ contributions. Dividing by a number that nearly vanishes produced
 recovered fractions of -0.96 and 3.42 and modal shares of 1.87 and
 -0.87. The modes were never the problem.
 
-So this version keeps FOUR modes, integrates over the GENERATION CELLS
-only, those where C > 0, reports the partition pointwise as well, and
-extends onto the shelf, since the projection needs vertical resolution
-alone.
 
 The per mode factorisation
 --------------------------
@@ -59,8 +55,6 @@ Method
 	Pi_n    = int_gen C_n dA / int_gen C dA
 	Sigma_N = sum_{n<=N} Pi_n
 
-The harmonic coefficients come from fig03_harmonics.nc. The vertical
-modes need the window mean stratification, cached in MEANCACHE.
 =================================================================
 """
 

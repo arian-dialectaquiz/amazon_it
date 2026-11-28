@@ -1,5 +1,5 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
+
+
 """
 fig01_plot.py
 =================================================================
@@ -24,18 +24,6 @@ without touching the rest.
 	axf  gs[2, :] bot  the difference in criticality between the runs,
 					   sharing the latitude axis of axe
 
-Layout notes
-------------
-* The three maps occupy one row at equal width. Every map axes is set
-  to aspect 'auto' so the drawn map fills its box, which is what keeps
-  the inset colour bars inside the panel.
-* Legends sit on a strip above their panel, so no curve is covered and
-  no axis has to be shortened to make room.
-* The criticality difference is a panel in its own right sharing the
-  latitude axis of the profile above it, in place of the inset that was
-  too small to read.
-
-Reads fig01_data.nc written by fig01_compute.py.
 =================================================================
 """
 

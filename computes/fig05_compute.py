@@ -1,5 +1,4 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
+
 """
 fig05_compute.py
 =================================================================
@@ -14,29 +13,7 @@ Computes and stores everything panels (a) to (f) need:
   (e)      cross isobath power against isobath depth, total and by mode
   (f)      radiated fraction and the share lost within the margin
 
-Outputs  fig05_data.nc, and the report written by fig05_report.py
-
-Two changes from the original plan, both forced by earlier figures
------------------------------------------------------------------
-1. The budget is closed with LINE INTEGRALS across isobaths rather than
-   with the pointwise divergence of the flux. The two are the same
-   quantity by the divergence theorem, but the divergence is a
-   horizontal derivative taken over two or three grid cells, and
-   Figure 1 places the mode one wavelength at eight to twelve cells
-   over the outer shelf. A line integral of F along a contour needs no
-   derivative at all, so it survives where the divergence does not.
-
-   The control volume of a depth band is bounded by two isobaths and,
-   because the configuration cuts the margin alongshore, by the domain
-   edges. Those edge segments are integrated explicitly and reported,
-   which turns the caveat carried in the earlier draft into a number.
-
-2. The modal flux is restricted to modes one and two and to h > 250 m.
-   Unlike the modal partition of the conversion in Figure 4, which
-   needs vertical resolution alone, a modal FLUX represents a
-   propagating wave and needs the horizontal wavelength resolved as
-   well. The points per wavelength of each mode are computed and the
-   area clearing eight is reported alongside every modal number.
+Outputs  fig05_data.nc
 
 Method
 ------
@@ -46,10 +23,6 @@ Method
 	Phi(h)  = closed line integral of F . n_offshore along an isobath
 	E       = Phi(1000 m) / int_{gen} C over 50 to 1000 m
 
-The harmonic coefficients come from fig03_harmonics.nc and the
-conversion from fig03_data.nc, so no pass over the model is needed. The
-vertical modes use the window mean stratification cached in MEANCACHE by
-fig04_compute.py.
 =================================================================
 """
 

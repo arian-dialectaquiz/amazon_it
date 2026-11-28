@@ -1,5 +1,4 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
+
 """
 fig04_plot.py
 =================================================================
@@ -14,17 +13,6 @@ Flat script. Every panel has its own axes handle.
 	axd  gs[1, 0:2]   cumulative recovered fraction against mode number
 	axe  gs[1, 2:4]   modal shares by band, window and run
 	axf  gs[1, 4:6]   per mode factorisation of the ratio between the runs
-
-Panel (f) has been through two earlier forms. The mode one share against
-the trapping index carried no relation, rank correlations of +0.02 to
-+0.37, and the bare ratio of the modal conversion said what changed
-without saying why. What it shows now is the factorisation
-
-	C_n = 0.5 phi_n(-H) P_n W cos(dphi_n)
-
-so that the ratio between the runs splits into the structure function at
-the bed, the amplitude of the modal pressure and the alignment, the
-three multiplying to the total with no residual.
 
 Conventions
 
